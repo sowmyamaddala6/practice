@@ -99,7 +99,10 @@ console.log(a<b);*/
 let b=9;
 console.log(a<=b);*/
 
+//Arrays
 
+let fruits=["Apple", "Banana", "Mango"];
+console.log(fruits);
 
 
 
